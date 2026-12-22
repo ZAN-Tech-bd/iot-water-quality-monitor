@@ -1,0 +1,12 @@
+# Early test sketches, not part of the project
+/blink/
+/uno_sensor/
+/turbidity_sensor/
+
+# Build output and local files
+build/
+*.hex
+*.bin
+*.elf
+secrets.h
+.vscode/
